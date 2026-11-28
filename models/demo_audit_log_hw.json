@@ -1,74 +1,623 @@
 [
   {
-    "t": 10310,
+    "t": 2229,
     "state": "LISTENING",
     "kind": "state",
     "label": "hey_machina",
-    "confidence": 0.882,
+    "confidence": 0.99,
     "outcome": "wake",
     "message": "Listening..."
   },
   {
-    "t": 13826,
+    "t": 2444,
+    "state": "AWAIT_CONFIRM",
+    "kind": "prompt",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "awaiting_confirm",
+    "message": "START - say CONFIRM"
+  },
+  {
+    "t": 2628,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor running at speed 3"
+  },
+  {
+    "t": 11467,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 11600,
+    "state": "AWAIT_CONFIRM",
+    "kind": "prompt",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "awaiting_confirm",
+    "message": "START - say CONFIRM"
+  },
+  {
+    "t": 11730,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor running at speed 3"
+  },
+  {
+    "t": 12966,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 13110,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 4"
+  },
+  {
+    "t": 17004,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 17129,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 5"
+  },
+  {
+    "t": 23469,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 23682,
     "state": "IDLE",
     "kind": "accepted",
     "label": "slower",
-    "confidence": 0.602,
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 4"
+  },
+  {
+    "t": 25305,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 25752,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "slower",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 3"
+  },
+  {
+    "t": 27069,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 27191,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "slower",
+    "confidence": 0.99,
     "outcome": "accepted",
     "message": "Speed 2"
   },
   {
-    "t": 18052,
+    "t": 28687,
     "state": "LISTENING",
     "kind": "state",
     "label": "hey_machina",
-    "confidence": 0.566,
+    "confidence": 0.99,
     "outcome": "wake",
     "message": "Listening..."
   },
   {
-    "t": 19569,
-    "state": "AWAIT_CONFIRM",
-    "kind": "prompt",
-    "label": "start",
-    "confidence": 0.877,
-    "outcome": "awaiting_confirm",
-    "message": "START - say CONFIRM"
+    "t": 28826,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "slower",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 1"
   },
   {
-    "t": 20085,
-    "state": "AWAIT_CONFIRM",
-    "kind": "rejected",
-    "label": "start",
-    "confidence": 0.612,
-    "outcome": "rejected_not_confirm",
-    "message": "Expected CONFIRM or CANCEL"
-  },
-  {
-    "t": 41287,
+    "t": 32460,
     "state": "LISTENING",
     "kind": "state",
     "label": "hey_machina",
-    "confidence": 0.607,
+    "confidence": 0.99,
     "outcome": "wake",
     "message": "Listening..."
   },
   {
-    "t": 42797,
+    "t": 32613,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 2"
+  },
+  {
+    "t": 33764,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 33860,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 3"
+  },
+  {
+    "t": 34954,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 35110,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 4"
+  },
+  {
+    "t": 36245,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 36374,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 5"
+  },
+  {
+    "t": 75768,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 75898,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "halt",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor halted, state cleared"
+  },
+  {
+    "t": 78870,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 79061,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "halt",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor halted, state cleared"
+  },
+  {
+    "t": 81723,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 81841,
     "state": "AWAIT_CONFIRM",
     "kind": "prompt",
     "label": "start",
-    "confidence": 0.903,
+    "confidence": 0.99,
     "outcome": "awaiting_confirm",
     "message": "START - say CONFIRM"
   },
   {
-    "t": 43311,
-    "state": "AWAIT_CONFIRM",
-    "kind": "rejected",
+    "t": 82067,
+    "state": "IDLE",
+    "kind": "accepted",
     "label": "start",
-    "confidence": 0.753,
-    "outcome": "rejected_not_confirm",
-    "message": "Expected CONFIRM or CANCEL"
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor running at speed 3"
+  },
+  {
+    "t": 91618,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 91738,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "slower",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 2"
+  },
+  {
+    "t": 93319,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 93455,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "slower",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 1"
+  },
+  {
+    "t": 94818,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 94954,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "slower",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Already at minimum speed 1"
+  },
+  {
+    "t": 96642,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 96770,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 2"
+  },
+  {
+    "t": 102430,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 102538,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 3"
+  },
+  {
+    "t": 103964,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 104114,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 4"
+  },
+  {
+    "t": 105277,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 105418,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "faster",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Speed 5"
+  },
+  {
+    "t": 106956,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 107052,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "pause",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Paused, speed retained"
+  },
+  {
+    "t": 114709,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 114929,
+    "state": "AWAIT_CONFIRM",
+    "kind": "prompt",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "awaiting_confirm",
+    "message": "START - say CONFIRM"
+  },
+  {
+    "t": 115189,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor running at speed 5"
+  },
+  {
+    "t": 141373,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 141603,
+    "state": "AWAIT_CONFIRM",
+    "kind": "prompt",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "awaiting_confirm",
+    "message": "START - say CONFIRM"
+  },
+  {
+    "t": 141807,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor running at speed 5"
+  },
+  {
+    "t": 151903,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 152142,
+    "state": "AWAIT_CONFIRM",
+    "kind": "prompt",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "awaiting_confirm",
+    "message": "START - say CONFIRM"
+  },
+  {
+    "t": 152341,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor running at speed 5"
+  },
+  {
+    "t": 165361,
+    "state": "LOCKOUT",
+    "kind": "safety",
+    "label": "E-STOP",
+    "confidence": 1.0,
+    "outcome": "lockout",
+    "message": "EMERGENCY STOP - all outputs de-energised"
+  },
+  {
+    "t": 166998,
+    "state": "IDLE",
+    "kind": "state",
+    "label": "",
+    "confidence": 0.0,
+    "outcome": "reset",
+    "message": "Reset - system armed"
+  },
+  {
+    "t": 168528,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 168770,
+    "state": "AWAIT_CONFIRM",
+    "kind": "prompt",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "awaiting_confirm",
+    "message": "START - say CONFIRM"
+  },
+  {
+    "t": 169027,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "start",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor running at speed 5"
+  },
+  {
+    "t": 172654,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 172857,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "pause",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Paused, speed retained"
+  },
+  {
+    "t": 174003,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 174162,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "halt",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor halted, state cleared"
+  },
+  {
+    "t": 175327,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.99,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 175506,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "halt",
+    "confidence": 0.99,
+    "outcome": "accepted",
+    "message": "Motor halted, state cleared"
   }
 ]
