@@ -269,6 +269,8 @@ class IntentFSM:
                 self.consecutive_rejects = 0
                 return [self._emit(Event('rejected', lbl, 'Cancelled',
                                          Tone.REJECT, conf, 'cancelled'), now_ms)]
+            if label == self.pending:
+                return []   # echo of the same utterance, not a new word
             return self._reject(now_ms, label, conf, 'rejected_not_confirm',
                                 'Expected CONFIRM or CANCEL')
         return []

@@ -77,6 +77,7 @@ def main():
     ap.add_argument('--threshold', type=float, default=0.80)
     ap.add_argument('--device', type=int, default=None)
     ap.add_argument('--no-voice', action='store_true')
+    ap.add_argument('--votes', type=int, default=3)
     args = ap.parse_args()
 
     q = queue.Queue()
@@ -93,7 +94,8 @@ def main():
 
     print('opening', args.port, '...')
     bridge = HardwareBridge(args.port)
-    fsm = IntentFSM(cfg=Config(conf_threshold=args.threshold))
+    fsm = IntentFSM(cfg=Config(conf_threshold=args.threshold, vote_n=args.votes,
+                             cmd_window_ms=6000, confirm_timeout_ms=6000))
 
     root = tk.Tk()
     HwApp(root, fsm, q, listener, bridge)

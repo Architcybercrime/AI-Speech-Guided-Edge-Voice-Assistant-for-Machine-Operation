@@ -1,0 +1,74 @@
+[
+  {
+    "t": 10310,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.882,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 13826,
+    "state": "IDLE",
+    "kind": "accepted",
+    "label": "slower",
+    "confidence": 0.602,
+    "outcome": "accepted",
+    "message": "Speed 2"
+  },
+  {
+    "t": 18052,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.566,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 19569,
+    "state": "AWAIT_CONFIRM",
+    "kind": "prompt",
+    "label": "start",
+    "confidence": 0.877,
+    "outcome": "awaiting_confirm",
+    "message": "START - say CONFIRM"
+  },
+  {
+    "t": 20085,
+    "state": "AWAIT_CONFIRM",
+    "kind": "rejected",
+    "label": "start",
+    "confidence": 0.612,
+    "outcome": "rejected_not_confirm",
+    "message": "Expected CONFIRM or CANCEL"
+  },
+  {
+    "t": 41287,
+    "state": "LISTENING",
+    "kind": "state",
+    "label": "hey_machina",
+    "confidence": 0.607,
+    "outcome": "wake",
+    "message": "Listening..."
+  },
+  {
+    "t": 42797,
+    "state": "AWAIT_CONFIRM",
+    "kind": "prompt",
+    "label": "start",
+    "confidence": 0.903,
+    "outcome": "awaiting_confirm",
+    "message": "START - say CONFIRM"
+  },
+  {
+    "t": 43311,
+    "state": "AWAIT_CONFIRM",
+    "kind": "rejected",
+    "label": "start",
+    "confidence": 0.753,
+    "outcome": "rejected_not_confirm",
+    "message": "Expected CONFIRM or CANCEL"
+  }
+]
